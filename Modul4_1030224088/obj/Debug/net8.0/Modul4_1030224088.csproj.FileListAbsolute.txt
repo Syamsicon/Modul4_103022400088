@@ -1,0 +1,14 @@
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\bin\Debug\net8.0\Modul4_1030224088.exe
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\bin\Debug\net8.0\Modul4_1030224088.deps.json
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\bin\Debug\net8.0\Modul4_1030224088.runtimeconfig.json
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\bin\Debug\net8.0\Modul4_1030224088.dll
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\bin\Debug\net8.0\Modul4_1030224088.pdb
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.AssemblyInfoInputs.cache
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.AssemblyInfo.cs
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.csproj.CoreCompileInputs.cache
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.dll
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\refint\Modul4_1030224088.dll
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.pdb
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.genruntimeconfig.cache
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\ref\Modul4_1030224088.dll

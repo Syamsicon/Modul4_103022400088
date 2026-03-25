@@ -12,3 +12,4 @@ C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.pdb
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.genruntimeconfig.cache
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\ref\Modul4_1030224088.dll
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\Modul4_1030224088\Modul4_1030224088\obj\Debug\net8.0\Modul4_1030224088.sourcelink.json

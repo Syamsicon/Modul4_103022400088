@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Modul4_1030224088")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40c992f251fcb3b1191ae503f180b81175b34094")]
 [assembly: System.Reflection.AssemblyProductAttribute("Modul4_1030224088")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Modul4_1030224088")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

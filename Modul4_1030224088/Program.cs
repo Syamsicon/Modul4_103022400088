@@ -22,6 +22,90 @@ class KodePaket
     }
 }
 
+class MesinKopi
+{
+    enum State {OFF, STANDBY, BREWING, MAINTENANCE}
+    private State state = State.OFF;
+
+    public void startMesin() 
+    {
+        string[] screenName = { "OFF", "STANDBY", "BREWING", "MAINTENANCE" };
+        bool start = true;
+        while (start)
+        {
+            Console.WriteLine("");
+            Console.WriteLine("Mesin " + screenName[(int)state]);
+            Console.Write("Enter Command : ");
+
+            string command = Console.ReadLine();
+            switch (state)
+            {
+                case State.OFF:
+                    if (command == "PowerOn")
+                    {
+                        Console.WriteLine("Mesin Off berubah menjadi Standby");
+                        state = State.STANDBY;
+                    }
+                    else if (command == "exit")
+                    {
+                        Console.WriteLine("keluar program");
+                        start = false;
+                    }
+                        break;
+
+                case State.STANDBY:
+                    if (command == "PowerOff")
+                    {
+                        Console.WriteLine("Mesin Standby berubah menjadi Off");
+                        state = State.OFF;
+                    }
+                    else if (command == "StartBrew")
+                    {
+                        Console.WriteLine("Mesin Standby berubah menjadi Brewing");
+                        state = State.BREWING;
+                    }
+                    else if (command == "StartMaintenance")
+                    {
+                        Console.WriteLine("Mesin Standby berubah menjadi Maintenance");
+                        state = State.MAINTENANCE;
+                    }
+                    else
+                    {
+                        Console.WriteLine("Perubahan state tidak valid");
+                    }
+                        break;
+
+                case State.BREWING:
+                    if (command == "FinishBrewing")
+                    {
+                        Console.WriteLine("Mesin Brewing berubah menjadi Standby");
+                        state = State.STANDBY;
+                    }
+                    else
+                    {
+                        Console.WriteLine("Perubahan state tidak valid");
+                    }
+                    break;
+
+                case State.MAINTENANCE:
+                    if (command == "FinishMaintenance")
+                    {
+                        Console.WriteLine("Mesin Maintenance berubah menjadi Standby");
+                        state = State.STANDBY;
+                    }
+                    else
+                    {
+                        Console.WriteLine("Perubahan state tidak valid");
+                    }
+                    break;
+            }
+        }
+    }
+        
+    
+}
+
+
 class program
 {
     static void Main(string[] args) 
@@ -37,5 +121,11 @@ class program
         Console.WriteLine("paket Business : " + kp.getKodePaket("Business"));
         Console.WriteLine("paket Student : " + kp.getKodePaket("Student"));
         Console.WriteLine("paket Traveler : " + kp.getKodePaket("Traveler"));
+
+        Console.WriteLine();
+
+        Console.WriteLine("=============== MESIN KOPI ===============");
+        MesinKopi kopi = new MesinKopi();
+        kopi.startMesin();
     }
 }
